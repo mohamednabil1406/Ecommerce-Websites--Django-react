@@ -10,6 +10,7 @@ from .serializers import ProductSerializer, CartSerializer, UserSerializer
 class ProductViewSet(viewsets.ReadOnlyModelViewSet):
     queryset = Product.objects.order_by('-created_at')
     serializer_class = ProductSerializer
+    permission_classes = [permissions.AllowAny]  #
 
     def get_queryset(self):
         qs = super().get_queryset()
