@@ -19,7 +19,7 @@ export default function Navbar(){
 
   return (
     <nav className="nav">
-      <Link to="/" className="logo">Dmart Shopping</Link>
+      <Link to="/" className="logo">ELECTRONICS</Link>
       <form onSubmit={handleSubmit} className="search">
         <input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search products..." />
       </form>
